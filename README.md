@@ -40,10 +40,6 @@ Python, PostgreSQL, SQLite staging data, Claude and Codex agents coordinated thr
 
 This repository currently documents the project. It does not include private investor lists, contact information, outreach records, credentials, or the internal production environment. Some orchestration improvements were implemented as development work rather than deployed end-to-end.
 
-## Screenshots
-
-Sanitized workflow screenshots and a sample-data demonstration will be added here.
-
 ## About me
 
 Graham Wallace · Bucknell University · Economics · Class of 2027
